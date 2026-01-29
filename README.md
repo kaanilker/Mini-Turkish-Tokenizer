@@ -462,7 +462,7 @@ Bu tokenizer'ı bilimsel çalışmalarda kullanıyorsan, lütfen şunu alıntı 
   title = {Mini Turkish Tokenizer},
   author = {[Kaan İlker Nacar]},
   year = {2025},
-  url = {https://huggingface.co/your-username/mini-turkish-tokenizer},
+  url = {https://huggingface.co/kaanilker/mini-turkish-tokenizer},
   license = {GPL-2.0}
 }
 ```
