@@ -1,6 +1,7 @@
 # Mini Turkish Tokenizer
 
 **A compact Turkish BPE tokenizer for small language models**
+Personal project · Turkish NLP
 
 Mini Turkish Tokenizer is a byte-pair-encoding (BPE) tokenizer with a vocabulary of 5,610 tokens. It is meant for small
 Turkish language models, where a large vocabulary would take up too much of the model. It is stored in the Hugging Face
